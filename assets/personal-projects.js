@@ -84,8 +84,8 @@ window.PERSONAL_PROJECTS = [
     status: "Active",
     logo: "assets/projects/albion-islander/logo.svg",
     description:
-      "One-key desktop assistant for Albion Online laborer runs, rewritten in C# from an earlier Python version. It reads the screen with the OCR built into Windows and never touches game memory or network traffic.",
-    stack: ["C#", ".NET 10", "Windows OCR", "Win32 API"],
+      "Turns Albion Online's laborer routine into a single keypress: it collects the output, upgrades the tier when offered, recognizes which laborer is open, finds the matching journal in your inventory and hands it over. Computer vision on screen captures, no game hooks.",
+    stack: ["C#", ".NET 10", "Avalonia", "OpenCV", "Windows OCR", "Win32 API"],
     links: [{ label: "Source code", url: "https://github.com/haniamine/albion-islander" }]
   },
   {
