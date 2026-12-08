@@ -145,7 +145,7 @@ strong { font-weight: 600; color: var(--ink); }
 }
 
 /* ---------- Sections ---------- */
-.section { padding: 56px 0; border-top: 1px solid var(--line); }
+.section { padding: 36px 0 56px; border-top: 1px solid var(--line); }
 .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 32px; flex-wrap: wrap; }
 .section-head h2 { font: 400 clamp(1.9rem, 3.6vw, 2.6rem)/1.1 var(--serif); letter-spacing: -0.02em; margin: 0; }
 .section-head p { color: var(--ink-2); margin: 8px 0 0; max-width: 52ch; }
@@ -226,7 +226,7 @@ strong { font-weight: 600; color: var(--ink); }
 .timeline ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--line-2); }
 .timeline li { position: relative; padding: 18px 12px 0 0; }
 .timeline li::before { content: ""; position: absolute; top: -5px; left: 0; width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 1.5px solid var(--ink-3); }
-.timeline li:first-child::before { background: var(--accent); border-color: var(--accent); }
+.timeline li:last-child::before { background: var(--accent); border-color: var(--accent); }
 .timeline .when { color: var(--ink-3); }
 .timeline .who { font-weight: 500; margin-top: 6px; }
 .timeline .what { color: var(--ink-2); font-size: 0.875rem; }
