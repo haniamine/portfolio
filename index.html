@@ -15,6 +15,8 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/site.js"></script>
+  <script src="assets/personal-projects.js" defer></script>
+  <script src="assets/projects.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -82,14 +84,25 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Selected work</p>
-            <h2>Projects</h2>
-            <p>Production platforms I've worked on across investment banking, retail banking, insurance and consumer products.</p>
+            <p class="eyebrow"><span class="v-pro">Selected work</span><span class="v-personal">Built on my own time</span></p>
+            <h2><span class="v-pro">Projects</span><span class="v-personal">Selected personal projects</span></h2>
+            <p><span class="v-pro">Production platforms I've worked on across investment banking, retail banking, insurance and consumer products.</span><span class="v-personal">Things I build outside work: desktop tools, web apps, extensions and games.</span></p>
           </div>
-          <a class="btn btn-ghost" href="details.html#experience">
-            Full experience
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
+          <div class="head-tools">
+            <label class="switch">
+              <input type="checkbox" id="personal-toggle" role="switch">
+              <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+              <span class="switch-label">Personal projects</span>
+            </label>
+            <a class="btn btn-ghost v-pro" href="details.html#experience">
+              Full experience
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost v-personal" href="https://github.com/haniamine" target="_blank" rel="noopener">
+              GitHub profile
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
         </div>
 
         <div class="projects">
@@ -194,6 +207,8 @@
             <span class="cta-link">Open the detailed CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </a>
         </div>
+
+        <div class="personal-list" id="personal-list" aria-live="polite"></div>
       </div>
     </section>
 

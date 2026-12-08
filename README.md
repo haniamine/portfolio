@@ -1,4 +1,4 @@
-# portfolio
+# Personal portfolio
 
 Personal portfolio and CV of **Amine Hani**, Senior Software Engineer (Frontend & Full-Stack).
 

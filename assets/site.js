@@ -18,6 +18,8 @@
   }
 
   try { var saved = sessionStorage.getItem(KEY); if (saved) root.dataset.theme = saved; } catch (e) {}
+  // Projects view (professional / personal), remembered in the browser
+  try { if (localStorage.getItem('show-personal') === '1') root.classList.add('show-personal'); } catch (e) {}
   paint();
   media.addEventListener('change', paint);
 
