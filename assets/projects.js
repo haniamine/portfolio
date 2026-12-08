@@ -2,6 +2,7 @@
 (function () {
   var KEY = 'show-personal';
   var root = document.documentElement;
+  var STATUS_TONE = { 'active': 'live', 'in progress': 'live', 'mvp': 'live', 'beta': 'live', 'live': 'live', 'completed': 'done', 'released': 'done' };
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -84,10 +85,17 @@
     head.appendChild(logo);
 
     var titles = el('div', 'pp-titles');
+    if (p.category) titles.appendChild(el('span', 'pp-category', p.category));
     titles.appendChild(el('h3', null, p.title));
     var meta = el('div', 'pp-meta');
     [].concat(p.type || []).forEach(function (t) { meta.appendChild(el('span', 'pp-type', t)); });
-    if (p.status) meta.appendChild(el('span', 'pp-status', p.status));
+    if (p.status) {
+      var tone = STATUS_TONE[p.status.toLowerCase()] || 'muted';
+      var st = el('span', 'pp-status tone-' + tone);
+      st.appendChild(el('i'));
+      st.appendChild(document.createTextNode(p.status));
+      meta.appendChild(st);
+    }
     if (p.year) meta.appendChild(el('span', 'pp-year mono', p.year));
     titles.appendChild(meta);
     head.appendChild(titles);

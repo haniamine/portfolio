@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Albion Islander mark: an island at sunset, orange sun over a wave on a rounded tile (same shapes and colors as the app's BrandMark). -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#3D1E15"/>
+  <circle cx="32" cy="27" r="13" fill="#F2552C"/>
+  <path d="M10,44 C18,36 26,36 32,42 C38,48 46,48 54,40 L54,54 C54,56 52,58 50,58 L14,58 C12,58 10,56 10,54 Z" fill="#FBBF24"/>
+  <path d="M10,50 C18,43 26,43 32,48 C38,53 46,53 54,47" fill="none" stroke="#3D1E15" stroke-width="3"/>
+</svg>
